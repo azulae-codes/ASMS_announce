@@ -101,34 +101,53 @@ h3 {
   padding: 15px;
   display: block;
 }
-
+.tabs {
+  background-size: cover;
+  border-bottom: 8px solid #3d3991;
+  padding-bottom: 20px;
+  transition: transform 0.3s ease-in-out;
+}
+.tabs:hover {
+  transform: translateY(-5px);
+}
 .announce1 {
   background-image: url("https://www.asms.net/assets/uploads/uploads/courses/_AUTOxAUTO_crop_center-center_75_none_ns/21076/20191023_ASMS_Campus_2082.webp");
-  border-bottom: 8px solid #3d3991;
-  padding-bottom: 20px;
 }
+
 .announce2 {
-  background-image: url("https://www.asms.net/assets/uploads/uploads/courses/_AUTOxAUTO_crop_center-center_75_none_ns/21076/20191023_ASMS_Campus_2082.webp");
-  border-bottom: 8px solid #3d3991;
-  padding-bottom: 20px;
+  background-image: url("https://www.asms.net/assets/uploads/Launch-Photos/Academics/_contentImage/NHS-Grant-2025.jpeg");
 }
 .announce3 {
-  border-bottom: 8px solid #3d3991;
-  padding-bottom: 20px;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhDGkuJJEFsuhR3SH0beCA2EhbMcJfEywRdI4iONhmGg&s=10");
 }
 .announce4 {
-  border-bottom: 8px solid #3d3991;
-  padding-bottom: 20px;
+  background-image: url("https://www.asms.net/assets/uploads/Launch-Photos/Academics/_cardImage/187750/2026_ASMS_SpecialProjects_2660.webp");
 }
 .announce5 {
-  border-bottom: 8px solid #3d3991;
-  padding-bottom: 20px;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSajJ4Q7FidOPRzXJuwrYymZnqixeaCwawouWaOuR-Hv5RlUfkfkt2EnXer&s=10");
 }
 .announce6 {
-  border-bottom: 8px solid #3d3991;
-  padding-bottom: 20px;
+  background-image: url("https://cdn.dribbble.com/userupload/43467181/file/original-ea52ca5d1de5123ae2ff3d4c56bd86f4.png");
 }
 .announce7 {
-  border-bottom: 8px solid #3d3991;
-  padding-bottom: 20px;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0DvFiRoWZvcq-H6t09DZSdhl5oaKOnNhYjxivfy84YgxGGq6-QjFwGZM&s=10");
+}
+
+.inner-tab {
+  background-color: rgba(255, 255, 255, 0.63);
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  height: 100%;
+  width: 90%;
+  display: block;
+  margin: 0 auto;
+  margin-top: 10px;
+}
+
+.website-body {
+  background-size: auto;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.6)),
+    url("https://wallpapers.com/images/hd/cool-green-background-2mkp1x3gdj2pqrs8.jpg");
 }
